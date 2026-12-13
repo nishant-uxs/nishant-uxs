@@ -1,11 +1,11 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0d1117,1e1b4b,312e81&height=120&section=header&text=Nishant%20Agarwal&fontSize=36&fontColor=e2e8f0" />
 
 <p align="center">
-  <strong>Software Engineer</strong> · Backend Systems · Smart Contracts · Zero-Knowledge Credentials
+  <strong>Software Engineer</strong> · Backend Systems · Open Source · Smart Contracts
 </p>
 
 <p align="center">
-  B.Tech CSE @ Bennett University · Web3 Intern @ Digital South Trust · India
+  B.Tech CSE @ Bennett University · India
 </p>
 
 <p align="center">
@@ -21,9 +21,9 @@
 
 | | |
 |:---|:---|
-| **Focus** | Backend systems · APIs & distributed storage · Ethereum smart contracts · ZK credentials |
+| **Focus** | Backend systems · distributed storage · OpenTelemetry · Ethereum smart contracts |
 | **Research** | BlockForge — **Accepted**, [NetCrypt 2026](https://github.com/nishant-uxs/labeval) |
-| **Open Source** | Selected upstream contributions merged into [Nethermind](https://github.com/NethermindEth/nethermind/pull/12739), [ClickHouse](https://github.com/ClickHouse/ClickHouse/pull/114003), [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-collector/pull/16144) · [all merged PRs](https://github.com/nishant-uxs/nishant-uxs/blob/main/OPEN_SOURCE.md) |
+| **Open Source** | Merged upstream work in [OpenTelemetry Collector Contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53100), [OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector/pull/16144), [ClickHouse](https://github.com/ClickHouse/ClickHouse/pull/114003), and [Nethermind](https://github.com/NethermindEth/nethermind/pull/12739) · [merged PRs](https://github.com/nishant-uxs/nishant-uxs/blob/main/OPEN_SOURCE.md) |
 | **Looking for** | SDE / backend engineering internships & roles |
 
 <br/>
@@ -35,14 +35,14 @@
 <td width="50%" valign="top">
 
 ### Krydo
-Privacy-preserving financial identity on Ethereum
+Privacy-preserving financial credentials
 
-Sigma-protocol ZK proofs over Pedersen commitments, Express API + SIWE auth, Firestore query layer, 154 Vitest tests, 3 Sepolia contracts, W3C VC export.
+Current work lives in [krydo-next](https://github.com/nishant-uxs/krydo-next) on Stellar Soroban. The earlier Ethereum version is [krydo](https://github.com/nishant-uxs/krydo): sigma-protocol ZK proofs, SIWE auth, Firestore query layer, 154 Vitest tests, 3 Sepolia contracts, W3C VC export.
 
 <br/>
 
-[![Code](https://img.shields.io/badge/Code-0f172a?style=for-the-badge&logo=github)](https://github.com/nishant-uxs/krydo)
-[![Live](https://img.shields.io/badge/Live-4f46e5?style=for-the-badge&logo=render&logoColor=white)](https://krydo.onrender.com)
+[![Code](https://img.shields.io/badge/Code-0f172a?style=for-the-badge&logo=github)](https://github.com/nishant-uxs/krydo-next)
+[![Live](https://img.shields.io/badge/Live-4f46e5?style=for-the-badge&logo=render&logoColor=white)](https://www.krydo.in)
 
 </td>
 <td width="50%" valign="top">
@@ -102,9 +102,10 @@ Accepted and presented · 4th International Conference on Networks and Cryptolog
 
 | Upstream | PR | Change |
 |:---|:---|:---|
-| [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind) | [#12739](https://github.com/NethermindEth/nethermind/pull/12739) | `eth_syncing` includes the beacon tip so consensus-layer catch-up is not reported as synced |
-| [ClickHouse](https://github.com/ClickHouse/ClickHouse) | [#114003](https://github.com/ClickHouse/ClickHouse/pull/114003) | Fixed Keeper `writeAt` ordering to prevent post-crash `CORRUPTED_DATA` on startup ([#112101](https://github.com/ClickHouse/ClickHouse/issues/112101)) |
+| [open-telemetry/opentelemetry-collector-contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib) | [#53100](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53100) | Guard BMC Helix rate-counter state against races and out-of-order samples |
 | [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | [#16144](https://github.com/open-telemetry/opentelemetry-collector/pull/16144) | Redacted non-empty `env` provider defaults in the unexpanded config snapshot |
+| [ClickHouse](https://github.com/ClickHouse/ClickHouse) | [#114003](https://github.com/ClickHouse/ClickHouse/pull/114003) | Fixed Keeper `writeAt` ordering to prevent post-crash `CORRUPTED_DATA` on startup ([#112101](https://github.com/ClickHouse/ClickHouse/issues/112101)) |
+| [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind) | [#12739](https://github.com/NethermindEth/nethermind/pull/12739) | `eth_syncing` includes the beacon tip so consensus-layer catch-up is not reported as synced |
 | [NomicFoundation/hardhat](https://github.com/NomicFoundation/hardhat) | [#8464](https://github.com/NomicFoundation/hardhat/pull/8464) | Prefer `process.env` for config variables over plugin hooks / keystore |
 | [wevm/viem](https://github.com/wevm/viem) | [#4903](https://github.com/wevm/viem/pull/4903) | ESM `_types` package.json module marker (TypeScript NodeNext) |
 | [WalletConnect](https://github.com/WalletConnect/walletconnect-monorepo) | [#7302](https://github.com/WalletConnect/walletconnect-monorepo/pull/7302) | `EventEmitter` `@types/node` annotations |
@@ -120,29 +121,36 @@ Accepted and presented · 4th International Conference on Networks and Cryptolog
 ## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,solidity,nodejs,react,postgres,git,githubactions&perline=9" />
+  <img src="https://skillicons.dev/icons?i=go,cpp,ts,js,py,solidity,nodejs,react,postgres,git,githubactions&perline=11" />
 </p>
 
 <p align="center">
+  <code>Go</code>
+  <code>C++</code>
   <code>TypeScript</code>
+  <code>Python</code>
   <code>Solidity</code>
   <code>Node.js</code>
-  <code>Ethereum</code>
-  <code>ZK proofs</code>
-  <code>Hardhat</code>
-  <code>IPFS</code>
-  <code>Stellar Soroban</code>
-  <code>React</code>
+  <code>OpenTelemetry</code>
   <code>PostgreSQL</code>
+  <code>React</code>
+  <code>Ethereum</code>
+  <code>Stellar Soroban</code>
 </p>
 
 <br/>
 
 ## Currently
 
-- Backend @ **Digital South Trust** (Crypto Suraksha — REST APIs & Web3 transaction workflows)
-- Shipping ZK credential infrastructure on Ethereum (**Krydo**)
+- B.Tech CSE at Bennett University
+- Open-source work in OpenTelemetry, with earlier merged fixes in ClickHouse and Nethermind
+- Krydo credential work, currently in [krydo-next](https://github.com/nishant-uxs/krydo-next)
 - Presented BlockForge at NetCrypt 2026
+
+## Experience
+
+- Web3 Blockchain Developer Intern, Digital South Trust · Mar 2026 – Jul 2026  
+  Backend modules and transaction workflows for Crypto Suraksha
 
 <br/>
 
