@@ -22,7 +22,7 @@
 | | |
 |:---|:---|
 | **Focus** | Backend systems · distributed storage · OpenTelemetry · Ethereum smart contracts |
-| **Research** | BlockForge — **Accepted**, [NetCrypt 2026](https://github.com/nishant-uxs/labeval) |
+| **Research** | BlockForge — **Published in IEEE Xplore** ([NETCRYPT 2026](https://ieeexplore.ieee.org/document/11822423), first author) |
 | **Open Source** | Merged upstream work in [OpenTelemetry Collector Contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53100), [OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector/pull/16144), [ClickHouse](https://github.com/ClickHouse/ClickHouse/pull/114003), and [Nethermind](https://github.com/NethermindEth/nethermind/pull/12739) · [merged PRs](https://github.com/nishant-uxs/nishant-uxs/blob/main/OPEN_SOURCE.md) |
 | **Looking for** | SDE / backend engineering internships & roles |
 
@@ -66,7 +66,7 @@ Blockchain-verified civic issue reporting
 ### BlockForge
 Decentralized lab assessment on Ethereum
 
-OpenZeppelin RBAC, IPFS CIDs on-chain (~92% storage reduction vs full artifacts), Gemini-assisted grading. NetCrypt 2026 paper.
+OpenZeppelin RBAC, IPFS CIDs on-chain (~92% storage reduction vs full artifacts), Gemini-assisted grading. [IEEE NETCRYPT 2026 paper](https://ieeexplore.ieee.org/document/11822423).
 
 <br/>
 
@@ -95,7 +95,8 @@ Multi-contract Soroban deployment, on-chain reputation scoring, live Testnet app
 ## Research & open source
 
 **Research** — *BlockForge: A Blockchain-Based Decentralized Platform for Transparent Academic Assessment*  
-Accepted and presented · 4th International Conference on Networks and Cryptology (NetCrypt 2026) · Oct 2026  
+Published in IEEE Xplore · 2026 4th International Conference on Networks and Cryptology (NETCRYPT), New Delhi · N. Agarwal, A. Agrahari, G. S. Rawat  
+DOI [10.1109/NETCRYPT70801.2026.11822423](https://doi.org/10.1109/NETCRYPT70801.2026.11822423) · [IEEE Xplore](https://ieeexplore.ieee.org/document/11822423)  
 → [labeval](https://github.com/nishant-uxs/labeval)
 
 **Open source** (merged upstream)
@@ -145,7 +146,7 @@ Accepted and presented · 4th International Conference on Networks and Cryptolog
 - B.Tech CSE at Bennett University
 - Open-source work in OpenTelemetry, with earlier merged fixes in ClickHouse and Nethermind
 - Krydo credential work, currently in [krydo-next](https://github.com/nishant-uxs/krydo-next)
-- Presented BlockForge at NetCrypt 2026
+- BlockForge paper published in IEEE Xplore (NETCRYPT 2026)
 
 ## Experience
 
