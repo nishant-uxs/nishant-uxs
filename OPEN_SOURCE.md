@@ -10,6 +10,7 @@ Strongest recent merges are listed first.
 
 | Repository | PR | Description | Merged |
 |------------|-----|-------------|--------|
+| [mozarkai/optics-framework](https://github.com/mozarkai/optics-framework) | [#1213](https://github.com/mozarkai/optics-framework/pull/1213) | Live mode refuses module names that sanitizing would silently change, instead of loading a different module than requested. | Dec 2026 |
 | [open-telemetry/opentelemetry-collector-contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib) | [#53100](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53100) | Protected BMC Helix rate-counter state from races and out-of-order samples. Guards the read-compare-write with a mutex and stores a sample only when it is newer than the current baseline. | Dec 2026 |
 | [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | [#16144](https://github.com/open-telemetry/opentelemetry-collector/pull/16144) | Redacted non-empty `env` provider defaults so they no longer remain in the unexpanded config snapshot. | Oct 2026 |
 | [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind) | [#12739](https://github.com/NethermindEth/nethermind/pull/12739) | Fixed `eth_syncing` reporting synced during consensus-layer catch-up by including the beacon tip in `HighestBlock`. | Sep 2026 |

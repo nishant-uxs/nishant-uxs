@@ -113,6 +113,7 @@ DOI [10.1109/NETCRYPT70801.2026.11822423](https://doi.org/10.1109/NETCRYPT70801.
 | [mastra-ai/mastra](https://github.com/mastra-ai/mastra) | [#20487](https://github.com/mastra-ai/mastra/pull/20487) · [#20518](https://github.com/mastra-ai/mastra/pull/20518) | Skip declined tools; reuse terminal nested snapshots |
 | [hyperlane-xyz/hyperlane-monorepo](https://github.com/hyperlane-xyz/hyperlane-monorepo) | [#9181](https://github.com/hyperlane-xyz/hyperlane-monorepo/pull/9181) | Avoid `HyperlaneMessage::from` panics on malformed payloads |
 | [FilOzone/pdp](https://github.com/FilOzone/pdp) + [filecoin-services](https://github.com/FilOzone/filecoin-services) | [#287](https://github.com/FilOzone/pdp/pull/287) · [#566](https://github.com/FilOzone/filecoin-services/pull/566) | `PiecesScheduledForRemoval` event + PDPVerifier ABI |
+| [mozarkai/optics-framework](https://github.com/mozarkai/optics-framework) | [#1213](https://github.com/mozarkai/optics-framework/pull/1213) | Live mode refuses module names that sanitizing would silently change |
 | [NomicFoundation/hardhat-website](https://github.com/NomicFoundation/hardhat-website) | [#288](https://github.com/NomicFoundation/hardhat-website/pull/288) | Node.js minimum version docs → v22.13.0 |
 
 → [Full list with dates](https://github.com/nishant-uxs/nishant-uxs/blob/main/OPEN_SOURCE.md)
@@ -151,7 +152,7 @@ DOI [10.1109/NETCRYPT70801.2026.11822423](https://doi.org/10.1109/NETCRYPT70801.
 ## Experience
 
 - Web3 Blockchain Developer Intern, Digital South Trust · Mar 2026 – Jul 2026  
-  Backend modules and transaction workflows for Crypto Suraksha
+  Crypto Suraksha backend: 7 Supabase Edge Function endpoints behind JWT auth, a soulbound certificate contract (OpenZeppelin v5.4) for Polygon, and 64 unit + E2E tests
 
 <br/>
 
