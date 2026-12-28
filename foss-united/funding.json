@@ -1,0 +1,82 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "contributor",
+    "name": "Nishant Agarwal",
+    "email": "agarwalnishant812@gmail.com",
+    "description": "I am Nishant Agarwal, an Indian B.Tech CSE undergraduate at Bennett University and an independent FOSS contributor. As of 27 December 2026, my audited GitHub record includes 20 merged PRs across 19 external public repositories, including two merged Go contributions to OpenTelemetry Collector. My work focuses on reliability, correctness and regression testing in infrastructure software.\n\nSelected evidence:\n- OpenTelemetry Collector Contrib #53100: synchronized shared rate counters and added three regression tests, including a 64-goroutine case: https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53100\n- OpenTelemetry Collector #16144: masked literal environment defaults in configuration snapshots: https://github.com/open-telemetry/opentelemetry-collector/pull/16144\n- ClickHouse #114003: corrected Raft log ordering affecting Keeper crash recovery: https://github.com/ClickHouse/ClickHouse/pull/114003\n- Nethermind #12739: corrected sync reporting with regression coverage: https://github.com/NethermindEth/nethermind/pull/12739\n\nI seek funding for my own upstream contributor time, not on behalf of OpenTelemetry or another project's maintainers. GitHub: https://github.com/nishant-uxs",
+    "webpageUrl": {
+      "url": "https://github.com/nishant-uxs",
+      "wellKnown": "https://github.com/nishant-uxs/nishant-uxs/blob/main/.well-known/funding-manifest-urls"
+    }
+  },
+  "projects": [
+    {
+      "guid": "otel-collector",
+      "name": "OpenTelemetry Collector",
+      "description": "Existing upstream Apache-2.0 Go project for vendor-neutral telemetry collection, processing and export. Proposed individual contributor work focuses on data correctness, recovery and regression coverage. Prior merged contribution: https://github.com/open-telemetry/opentelemetry-collector/pull/16144. I am an independent contributor seeking support for my own time, not an owner or maintainer soliciting funds on the project's behalf.",
+      "webpageUrl": {
+        "url": "https://opentelemetry.io/docs/collector/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/open-telemetry/opentelemetry-collector"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "observability",
+        "telemetry",
+        "go",
+        "distributed-systems",
+        "developer-tools"
+      ]
+    },
+    {
+      "guid": "otel-collector-contrib",
+      "name": "OpenTelemetry Collector Contrib",
+      "description": "Existing upstream Apache-2.0 repository of community-maintained Collector components. Proposed contributor work includes reproducible reliability investigations, tests and patches in relevant components. Prior merged contribution: https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53100. Funding is requested for my individual upstream contribution time only, without claiming project authorization or endorsement.",
+      "webpageUrl": {
+        "url": "https://opentelemetry.io/docs/collector/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "observability",
+        "telemetry",
+        "go",
+        "distributed-systems",
+        "developer-tools"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "grant-disbursement",
+        "type": "other",
+        "description": "Institutional fellowship disbursement through the funder's agreed process. Contact the applicant to arrange payment securely; bank details are not published."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "otel-reliability-fellowship",
+        "status": "active",
+        "name": "OpenTelemetry Collector reliability and regression testing fellowship",
+        "description": "INR 100,000 for 260 hours of individual contributor work, March-May 2027. Mar: scope 3 issues, reproduce 2, submit 1 tested PR. Apr: submit 2 more tested PRs; address review. May: submit 1 more PR, publish a reliability guide and community walkthrough. Monthly public progress reports; merges depend on upstream review. Detailed budget, goals and evidence: https://github.com/nishant-uxs/nishant-uxs/blob/main/FOSS_United_Fellowship_Proposal.md",
+        "amount": 100000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": [
+          "grant-disbursement"
+        ]
+      }
+    ]
+  }
+}
