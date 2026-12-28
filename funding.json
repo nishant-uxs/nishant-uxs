@@ -12,6 +12,50 @@
       "wellKnown": "https://github.com/nishant-uxs/nishant-uxs/blob/main/.well-known/funding-manifest-urls"
     }
   },
+  "projects": [
+    {
+      "guid": "otel-collector",
+      "name": "OpenTelemetry Collector",
+      "description": "Existing upstream Apache-2.0 Go project for vendor-neutral telemetry collection, processing and export. Proposed individual contributor work focuses on data correctness, recovery and regression coverage. Prior merged contribution: https://github.com/open-telemetry/opentelemetry-collector/pull/16144. I am an independent contributor seeking support for my own time, not an owner or maintainer soliciting funds on the project's behalf.",
+      "webpageUrl": {
+        "url": "https://opentelemetry.io/docs/collector/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/open-telemetry/opentelemetry-collector"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "observability",
+        "telemetry",
+        "go",
+        "distributed-systems",
+        "developer-tools"
+      ]
+    },
+    {
+      "guid": "otel-collector-contrib",
+      "name": "OpenTelemetry Collector Contrib",
+      "description": "Existing upstream Apache-2.0 repository of community-maintained Collector components. Proposed contributor work includes reproducible reliability investigations, tests and patches in relevant components. Prior merged contribution: https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53100. Funding is requested for my individual upstream contribution time only, without claiming project authorization or endorsement.",
+      "webpageUrl": {
+        "url": "https://opentelemetry.io/docs/collector/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "observability",
+        "telemetry",
+        "go",
+        "distributed-systems",
+        "developer-tools"
+      ]
+    }
+  ],
   "funding": {
     "channels": [
       {
