@@ -1,0 +1,38 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "contributor",
+    "name": "Nishant Agarwal",
+    "email": "agarwalnishant812@gmail.com",
+    "description": "I am Nishant Agarwal, an Indian B.Tech CSE undergraduate at Bennett University and an independent FOSS contributor. As of 27 December 2026, my audited GitHub record includes 20 merged PRs across 19 external public repositories, including two merged Go contributions to OpenTelemetry Collector. My work focuses on reliability, correctness and regression testing in infrastructure software.\n\nSelected evidence:\n- OpenTelemetry Collector Contrib #53100: synchronized shared rate counters and added three regression tests, including a 64-goroutine case: https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53100\n- OpenTelemetry Collector #16144: masked literal environment defaults in configuration snapshots: https://github.com/open-telemetry/opentelemetry-collector/pull/16144\n- ClickHouse #114003: corrected Raft log ordering affecting Keeper crash recovery: https://github.com/ClickHouse/ClickHouse/pull/114003\n- Nethermind #12739: corrected sync reporting with regression coverage: https://github.com/NethermindEth/nethermind/pull/12739\n\nI seek funding for my own upstream contributor time, not on behalf of OpenTelemetry or another project's maintainers. GitHub: https://github.com/nishant-uxs",
+    "webpageUrl": {
+      "url": "https://github.com/nishant-uxs",
+      "wellKnown": "https://github.com/nishant-uxs/nishant-uxs/blob/main/.well-known/funding-manifest-urls"
+    }
+  },
+  "funding": {
+    "channels": [
+      {
+        "guid": "grant-disbursement",
+        "type": "other",
+        "description": "Institutional fellowship disbursement through the funder's agreed process. Contact the applicant to arrange payment securely; bank details are not published."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "otel-reliability-fellowship",
+        "status": "active",
+        "name": "OpenTelemetry Collector reliability and regression testing fellowship",
+        "description": "REQUEST: INR 100,000, one-time, for 1 March–31 May 2027 (13 weeks, approximately 20 hours/week). The entire request is a contributor stipend for approximately 260 hours of engineering, reproduction, testing, upstream review and public knowledge transfer. No additional equipment, cloud or travel funding is requested.\n\nPURPOSE: Strengthen reliability and correctness in the existing OpenTelemetry Collector core and contrib Go repositories. Prioritize reproducible failure-recovery, data-correctness and concurrency issues, design scoped fixes with regression tests, and respond to maintainer feedback. Reliable collection benefits users of vendor-neutral observability infrastructure, including Indian developers and organizations.\n\nINITIAL CANDIDATES (open and unassigned when checked on 28 December 2026; not reserved or endorsed):\n- Queue shutdown and recovery: https://github.com/open-telemetry/opentelemetry-collector/issues/16705\n- Oversized queue requests: https://github.com/open-telemetry/opentelemetry-collector/issues/16761\n- Status reporting concurrency: https://github.com/open-telemetry/opentelemetry-collector/issues/12495\nReconfirm status and coordinate with upstream before implementation; substitute comparable work if these issues are resolved or claimed.\n\nMARCH: Align a backlog of at least three candidate issues with upstream maintainers; publish two reproducible cases or test harnesses; submit at least one substantive tested PR and publish a progress report.\nAPRIL: Submit at least two further substantive upstream PRs with applicable regression tests; run relevant package tests and race checks where appropriate; address review feedback and publish a second progress report.\nMAY: Submit at least one further substantive PR (four total); complete a public reliability troubleshooting guide or reproducible test walkthrough; publish the final progress report and one community-facing technical walkthrough, talk or article.\n\nSUCCESS EVIDENCE: At least three documented reproducible cases, four substantive upstream PR submissions as a target, applicable regression tests, three public monthly reports, and one reusable learning resource. Merges depend on independent maintainer review; evidence will reflect actual submissions, review responses and outcomes rather than promised merges. Upstream code and tests will follow project licensing and contribution policies; any sensitive security findings will follow coordinated disclosure.\n\nCOMMUNITY: Share the practical testing workflow with Indian student and FOSS communities and make the technical learning resource publicly accessible. Continue responding to outstanding upstream reviews after the fellowship. Open to periodic funder check-ins, reasonable disbursement terms, and a smaller award with mutually agreed scope.\n\nThis is an individual contributor fellowship proposal, subject to eligibility and maintainer coordination; no organizational endorsement or issue assignment is claimed.",
+        "amount": 100000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": [
+          "grant-disbursement"
+        ]
+      }
+    ]
+  }
+}
